@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## v0.1.0（2026-12-27）
 
 - **R176 · 苹果极简浅色主题（S1 霜雾浮白深钛墨 · Apple Grouped Frost，首版目标 `v0.1.0`）**
   - 新增 `shared/themes.ts` 作为唯一权威主题源：冻结导出 `APPLE_GROUPED_FROST_THEME`（`PluginThemeContribution`）与只读列表 `APPLE_LIGHT_THEMES`，14 个 `PluginThemeColors` 色槽与已拍板的 v3 设计图 S1 逐字一致，仅类型引用 SDK、零运行时依赖。
