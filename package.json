@@ -1,0 +1,29 @@
+{
+  "name": "paseo-apple-light-themes",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Apple Grouped Frost light theme contribution for Paseo",
+  "type": "module",
+  "files": [
+    "paseo-plugin.json",
+    "OVERVIEW.md",
+    "README.md",
+    "CHANGELOG.md",
+    "index.client.tsx",
+    "shared/"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:check": "node scripts/check-host-compile.mjs",
+    "check:host-compile": "node scripts/check-host-compile.mjs --managed-install",
+    "check:docs": "node scripts/check-docs.mjs",
+    "check:requirements": "node scripts/check-requirements.mjs",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@getpaseo/plugin": "0.22.4",
+    "@types/node": "24.19.4",
+    "typescript": "5.9.3",
+    "vitest": "4.1.12"
+  }
+}

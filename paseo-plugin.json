@@ -1,0 +1,15 @@
+{
+  "id": "paseo-apple-light-themes",
+  "name": "苹果极简浅色主题",
+  "description": "v0.1.0 · 为 Paseo 提供苹果极简浅色配色方案（S1 霜雾浮白深钛墨 · Apple Grouped Frost），手机端与电脑端 1:1 统一呈现。",
+  "requirements": {
+    "paseo": ">=0.22.4"
+  },
+  "build": [
+    [
+      "npm",
+      "ci",
+      "--omit=dev"
+    ]
+  ]
+}
